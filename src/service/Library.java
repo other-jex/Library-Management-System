@@ -98,13 +98,7 @@ public class Library {
         System.out.println("✅ Book returned successfully!");
     }
 
-    public ArrayList<Book> getAllBooks() {
-        return books;
-    }
 
-    public ArrayList<Member> getAllMembers() {
-        return members;
-    }
 
 
 
